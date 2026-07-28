@@ -215,3 +215,9 @@ Chegou a hora de provar que você sabe usar metaprogramação com responsabilida
 4. Caso o usuário referencie uma constante que não existe na fórmula (ex: `IMPOSTO_SP`), o seu sistema deve capturar isso via `const_missing` dentro do escopo isolado, buscar se existe um valor de substituição padrão cadastrado em um dicionário de taxas e injetar o valor automaticamente na fórmula.
 5. **Segurança Máxima:** Você deve impedir que fórmulas contendo palavras perigosas ou caracteres não permitidos (como `system`, `Kernel`, `eval`, `send`, `destroy`) sejam executadas, lançando uma exceção customizada `SecurityError`.
 
+## 🔗 Links de Referência para Aprofundamento
+
+- **Zeitwerk Gem (Autoloading do Rails):** [Zeitwerk no GitHub](https://github.com/fxn/zeitwerk) — Leia a documentação técnica para entender como o Rails moderno aboliu o uso de `require` manipulando constantes dinâmicas de forma incrivelmente otimizada.
+- **Documentação Oficial Ruby:** [Class Binding](https://ruby-doc.org/core-3.0.3/Binding.html) — Entenda os métodos fundamentais disponíveis no objeto de escopo.
+- **OWASP Ruby Security Guide:** [Evitando injeções com eval](https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html) — Diretrizes de segurança cibernética para engenheiros sobre como mitigar riscos de segurança ao avaliar códigos dinâmicos.
+
